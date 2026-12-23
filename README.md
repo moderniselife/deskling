@@ -84,7 +84,7 @@ From across the room you can:
 - [x] Cursor hooks and the `deskling` CLI
 - [x] Firmware: builds for ESP32-P4; UI verified in the simulator
 - [x] 3D-printable case (parametric, fit-checked in code)
-- [ ] First boot on the real board: confirm LCD revision, touch orientation, C6 firmware
+- [x] First boot on the real board: confirm LCD revision, touch orientation, C6 firmware
 - [x] On-screen Wi-Fi setup, browser installer, settings page at `deskling.local`, over-the-air updates with rollback
 - [x] Sounds: synthesized chirps through the ES8311 speaker, volume and quiet hours
 - [x] Website with a live, playable Deskling and a public browser installer
